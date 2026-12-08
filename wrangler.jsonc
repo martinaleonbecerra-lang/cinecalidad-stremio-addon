@@ -10,7 +10,7 @@
     {
       "binding": "DB",
       "database_name": "cinecalidad",
-      "database_id": "32b42cff-5004-487c-ac2d-83f6bdbf9200",
+      "database_id": "e9eed378-4ded-4fd0-ac22-6aaac88f9e82",
       "migrations_dir": "migrations"
     }
   ],
